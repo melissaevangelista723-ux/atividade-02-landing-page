@@ -1,0 +1,218 @@
+:root {
+  --principal: #f97316;
+  --escuro-cor: #c2410c;
+  --escuro: #1e293b;
+  --claro: #fff7ed;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--claro);
+  color: var(--escuro);
+  line-height: 1.6;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--escuro-cor);
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.marca {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: var(--escuro-cor);
+}
+
+.cta {
+  display: inline-block;
+  background: var(--principal);
+  color: white;
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.35);
+  transition: background 0.3s, transform 0.3s;
+}
+
+.cta:hover {
+  background: var(--escuro-cor);
+  transform: translateY(-3px);
+}
+
+.cta.pequeno {
+  padding: 8px 18px;
+  box-shadow: none;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 40px;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 70px 24px;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero strong {
+  color: var(--principal);
+}
+
+.hero p {
+  margin-bottom: 26px;
+  font-size: 1.1rem;
+}
+
+.link-secundario {
+  margin-left: 16px;
+  color: var(--escuro-cor);
+  font-weight: 500;
+}
+
+.celular {
+  width: 225px;
+  height: 400px;
+  margin: 0 auto;
+  border: 12px solid var(--escuro);
+  border-radius: 36px;
+  background: white;
+  padding: 40px 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+.tela p {
+  background: var(--claro);
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 12px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+@keyframes flutuar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+.vantagens,
+.como,
+.planos {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.card,
+.plano {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.icone {
+  font-size: 44px;
+}
+
+.passos {
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+}
+
+.passos li {
+  margin-bottom: 12px;
+}
+
+.preco {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--principal);
+}
+
+.preco span {
+  font-size: 1rem;
+  color: #64748b;
+}
+
+.plano ul {
+  list-style: none;
+  margin: 16px 0 24px;
+}
+
+.plano ul li {
+  margin-bottom: 8px;
+}
+
+.destaque {
+  border: 3px solid var(--principal);
+  transform: scale(1.05);
+}
+
+footer {
+  background: var(--escuro);
+  color: white;
+  text-align: center;
+  padding: 24px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .link-secundario {
+    display: block;
+    margin: 14px 0 0;
+  }
+
+  .destaque {
+    transform: none;
+  }
+}
